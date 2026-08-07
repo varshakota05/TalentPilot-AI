@@ -1,0 +1,6 @@
+{
+  "name": "HireSense AI - Intelligent Recruitment & ATS Platform",
+  "description": "Enterprise AI-powered recruitment platform with automated resume parsing, ATS scoring, candidate ranking against job descriptions, AI interview question generation, and real-time hiring analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
